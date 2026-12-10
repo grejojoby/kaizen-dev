@@ -4,7 +4,7 @@
 
 A portable coding-agent skill: inspect the real project, make the smallest complete change, verify it, and report evidence.
 
-[View the Kaizen Dev landing page](https://grejojoby.github.io/kaizen-dev/) · [Install the skill](#install)
+[View the Kaizen Dev landing page](https://grejojoby.github.io/kaizen-dev/) · [Install the skill](#install) · [Illustrative walkthrough](examples/focused-bug-fix.md)
 [![Skills.sh installs](https://skills.sh/b/grejojoby/kaizen-dev)](https://skills.sh/grejojoby/kaizen-dev/kaizen-dev)
 
 ## Install
@@ -55,6 +55,6 @@ The skill adapts practices associated with *genchi genbutsu* (inspect the actual
 
 ## Try it. Check it.
 
-The [`SKILL.md`](skills/kaizen-dev/SKILL.md) is the whole runtime skill. Read a [worked example](examples/focused-bug-fix.md), try the [behavior-evaluation scenarios](evals/cases.json), and use the [scoring rubric](docs/evaluation.md). No model-performance gain is claimed; results should be measured and reported with failures and setup details.
+The [`SKILL.md`](skills/kaizen-dev/SKILL.md) is the whole runtime skill. The walkthrough is hand-written, not a recorded agent run. Try the [behavior-evaluation scenarios](evals/cases.json) and [scoring rubric](docs/evaluation.md) to assess an actual run. No model-performance gain is claimed; results should be reported with setup details and failures.
 
 [Principles](docs/principles.md) · [Workflow](docs/workflow.md) · [Research](docs/research.md) · [Contributing](CONTRIBUTING.md) · [Pages deployment](docs/pages-deployment.md) · [Release checklist](docs/release-checklist.md) · [MIT License](LICENSE)
