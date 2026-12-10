@@ -5,6 +5,7 @@
 A portable coding-agent skill: inspect the real project, make the smallest complete change, verify it, and report evidence.
 
 [View the Kaizen Dev landing page](https://grejojoby.github.io/kaizen-dev/) · [Install the skill](#install)
+[![Skills.sh installs](https://skills.sh/b/grejojoby/kaizen-dev)](https://skills.sh/grejojoby/kaizen-dev/kaizen-dev)
 
 ## Install
 
